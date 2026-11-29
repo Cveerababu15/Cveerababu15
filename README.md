@@ -1,243 +1,252 @@
 <h1 align="center">Veerababu Chakali</h1>
 
+<h3 align="center">Software Developer | MERN Stack | Full Stack Development</h3>
+
 <p align="center">
-  <strong>Software Developer | MERN Stack | Open to Work</strong>
+  <a href="mailto:devveerababu@gmail.com">Email</a> •
+  <a href="https://www.linkedin.com/in/veerababu-developer/">LinkedIn</a> •
+  <a href="https://react-portfolia-kappa.vercel.app/">Portfolio</a> •
+  <a href="https://github.com/Cveerababu15">GitHub</a> •
+  <a href="https://leetcode.com/u/vicky8337284/">LeetCode</a>
 </p>
 
 <p align="center">
-  <a href="mailto:devveerababu@gmail.com">Email</a> &nbsp;•&nbsp;
-  <a href="https://www.linkedin.com/in/veerababu-developer/">LinkedIn</a> &nbsp;•&nbsp;
-  <a href="https://react-portfolia-kappa.vercel.app/">Portfolio</a> &nbsp;•&nbsp;
-  <a href="https://leetcode.com/u/vicky8337284/">LeetCode</a>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=650&lines=MERN+Stack+Developer;Building+Full+Stack+Applications;Developing+REST+APIs;Learning+and+Improving+Every+Day" alt="Typing animation" />
 </p>
 
 ---
 
 ## About Me
 
-I am a **Software Developer and 2025 Computer Science graduate** with hands-on experience in **MERN Stack development, full-stack application development, REST APIs, authentication, database design, and modern frontend development**.
+I'm a **Computer Science graduate (B.Tech, 2025)** with hands-on experience in full-stack web development and professional internships.
 
-My primary focus is building practical web applications using **React.js, JavaScript, Node.js, Express.js, MongoDB, TypeScript, Next.js, REST APIs, JWT authentication, and RBAC**.
+My primary focus is building practical web applications using:
 
-I also have experience with **AI API integration, Postman API testing, Git/GitHub, Cloudinary, Vercel, Render, Docker, and CI/CD concepts**.
+- React.js, JavaScript, and TypeScript
+- Node.js and Express.js
+- MongoDB and Mongoose
+- REST API development
+- JWT Authentication and RBAC
+- Modular backend architecture
 
-Currently, I am looking for a **full-time Software Developer / Full Stack Developer opportunity** where I can contribute to real-world products, strengthen my engineering skills, and grow with a strong development team.
+I have contributed to real-world codebases through GitHub issues, pull requests, API development, frontend improvements, and application security fixes.
+
+Currently, I'm working on backend development at an early-stage startup and contributing to a learning platform at UptoSkills.
+
+**Career Objective:** To contribute to real-world software products, strengthen my engineering skills, and grow as a Software Developer.
 
 ---
 
-## Tech Stack
+## Technical Skills
 
-### Languages
-
-<p>
-  <img src="https://skillicons.dev/icons?i=javascript,typescript,python" />
-</p>
-
-**JavaScript (ES6+)** · **TypeScript** · **Python** · **SQL**
-
-### Frontend
+### Programming Languages
 
 <p>
-  <img src="https://skillicons.dev/icons?i=react,nextjs,html,css,tailwind,redux" />
+  <img src="https://skillicons.dev/icons?i=javascript,typescript,python" alt="Programming languages" />
 </p>
 
-**React.js** · **Next.js** · **TypeScript** · **Redux Toolkit** · **Zustand** · **HTML5** · **CSS3** · **Tailwind CSS**
+`JavaScript (ES6+)` · `TypeScript` · `SQL`
 
-### Backend
+### Frontend Development
 
 <p>
-  <img src="https://skillicons.dev/icons?i=nodejs,express" />
+  <img src="https://skillicons.dev/icons?i=react,nextjs,html,css,tailwind,redux" alt="Frontend technologies" />
 </p>
 
-**Node.js** · **Express.js** · **REST API Design** · **MVC Architecture** · **Modular Backend Architecture** · **Redis** · **CI/CD** 
- 
-### Database
+`React.js` · `Next.js` · `HTML5` · `CSS3` · `Tailwind CSS` · `Framer Motion`
+
+### Backend Development
 
 <p>
-  <img src="https://skillicons.dev/icons?i=mongodb" />
+  <img src="https://skillicons.dev/icons?i=nodejs,express" alt="Backend technologies" />
 </p>
 
-**MongoDB** · **Mongoose** · **SQL** · **Database Design** 
+`Node.js` · `Express.js` · `REST APIs` · `MVC Architecture` · `Modular Backend Architecture`
+
+### Databases
+
+<p>
+  <img src="https://skillicons.dev/icons?i=mongodb,mysql" alt="Database technologies" />
+</p>
+
+`MongoDB` · `Mongoose` · `MySQL`
 
 ### Authentication & Security
 
-**JWT Authentication** · **Role-Based Access Control (RBAC)** · **API Validation**
-
-### AI Integration
-
-**AI APIs** · **DeepSeek API** · **Hugging Face API** · **AI-powered Features**
+`JWT Authentication` · `Role-Based Access Control (RBAC)` · `API Validation`
 
 ### Tools & Platforms
 
 <p>
-  <img src="https://skillicons.dev/icons?i=git,github,postman,docker,vscode,vercel" />
+  <img src="https://skillicons.dev/icons?i=git,github,postman,docker,vscode,vercel" alt="Developer tools" />
 </p>
 
-**Git** · **GitHub** · **Postman** · **Docker** · **VS Code** · **Vercel** · **Render** · **Cloudinary**
+`Git` · `GitHub` · `Postman` · `VS Code` · `Vercel` · `Render` · `Cloudinary`
 
-### Core Concepts
+### Familiar With
 
-**Object-Oriented Programming** · **Data Structures & Algorithms** · **Debugging** · **REST APIs** · **Authentication** · **Database Design** · **Software Architecture** · **SDLC*
+`Redux Toolkit` · `Zustand` · `Docker`
 
 ---
 
 ## Professional Experience
 
+### MERN Stack Intern — Arpzo Tech
+
+**Sep 2026 – Present | Remote**
+
+- Building the delivery-rider backend for a food ordering platform with restaurant POS features using Node.js and Express.js.
+- Developing Mongoose schemas, validation middleware, and centralised error handling.
+- Working with modular routes and controllers.
+- Contributing to admin and manager dashboards built with Next.js and TypeScript.
+
 ### MERN Stack Intern — UptoSkills
 
-**Oct 2026 – Present · India · Remote**
-* Working on real-world **MERN Stack development tasks** and assigned GitHub issues.
-* Analysing existing codebases, identifying bugs, and implementing required fixes.
-* Developing, testing, and submitting code changes through **Git commits and Pull Requests**.
-* Collaborating with mentors and team members through daily discussions and code reviews.
+**Oct 2026 – Present | Remote**
 
-
----
-
-### MERN Stack Developer — Arpvo Tech
-
-**Sep 2026 – Present · Bengaluru · Remote**
-
-* Contributing to a scalable full-stack application using **Node.js, Express.js, MongoDB, Next.js, and TypeScript**.
-* Developing **REST APIs, authentication, validation, database architecture, and modular backend components**.
-* Building reusable and maintainable frontend architecture using **Next.js, TypeScript, and Tailwind CSS**.
-* Collaborating with developers on **API integration, system design, testing, and technical documentation**.
-* Improving application architecture with a focus on **scalability, performance, security, and maintainability**.
-
----
+- Contributed **7+ merged pull requests** to AI Mentor, a learning platform built with React.js, Express.js, PostgreSQL, and FastAPI.
+- Built an admin endpoint for updating lesson videos with course-ownership validation.
+- Improved API security by sanitising error responses and adding a cooldown to forgot-password requests.
+- Implemented React Error and Suspense boundaries.
+- Added shared Zod password validation with a live checklist and keyboard-accessible navigation.
 
 ### Web Development Intern — HashCode Technologies
 
-**Jan 2026 – Apr 2026 · Bengaluru, Karnataka**
+**Jan 2026 – Apr 2026 | Remote**
 
-* Built and maintained **10+ reusable React.js components** across production pages using JavaScript and Tailwind CSS.
-* Integrated **Framer Motion** page transitions to improve navigation flow and user interaction.
-* Refined navigation and footer components to maintain consistent layouts across production pages.
-* Standardised typography, colours, and reusable Tailwind utility classes for a consistent UI.
+- Built and maintained **10+ reusable React.js components** for client websites.
+- Implemented Framer Motion transitions to improve navigation and user interaction.
+- Refined navigation and footer components for consistent layouts.
+- Standardised typography, styling, and reusable Tailwind utility classes.
 
 ---
 
 ## Featured Projects
 
+### JobTracker AI — Job Application Tracker & Resume Analyser
+
+**Tech Stack:** React.js · Node.js · Express.js · MongoDB · JWT · DeepSeek API
+
+A full-stack application for tracking job applications and analysing resumes against job descriptions.
+
+**Key Features**
+
+- Built a dashboard for managing job applications and interview schedules.
+- Implemented JWT-based user authentication.
+- Extracted resume text using Multer and pdf-parse.
+- Integrated DeepSeek API to compare resumes with job descriptions.
+- Generated resume match scores and analysis.
+- Implemented keyword-based fallback processing for API failures.
+
+<p>
+  <a href="https://github.com/Cveerababu15/AI-Job-Application-Tracker">Repository</a> •
+  <a href="https://ai-job-application-tracker-ten.vercel.app/">Live Demo</a>
+</p>
+
+---
+
 ### AgroConnect — Farm-to-Table Supply Platform
 
-`MongoDB` `Express.js` `React.js` `Node.js` `JWT` `Tailwind CSS`
+**Tech Stack:** React.js · Node.js · Express.js · MongoDB · JWT · Tailwind CSS
 
-A multi-role MERN platform connecting **farmers, restaurants, and delivery drivers** through role-specific dashboards.
+A multi-role platform connecting farmers, restaurants, and delivery drivers through role-specific dashboards.
 
-**Highlights**
+**Key Features**
 
-* Built separate dashboards for farmers, restaurants, and drivers.
-* Implemented **JWT authentication and RBAC middleware** for role-based access control.
-* Designed **15+ REST API endpoints** using Express.js and MVC architecture.
-* Implemented product, order, and delivery workflows.
-* Tested API, authentication, and role-based workflows using **Postman**.
+- Developed separate dashboards for farmers, restaurants, and drivers.
+- Implemented JWT authentication and RBAC middleware.
+- Built **15+ REST API endpoints** using the MVC architecture.
+- Developed product, order, and delivery workflows.
+- Tested authentication and role-based API workflows using Postman.
 
-<a href="https://github.com/Cveerababu15/AgroConnect">Repository</a>  •  <a href="https://agro-connect-wgmn.vercel.app">Live Demo</a>
-
----
-
-### JobTracker AI — Resume ATS Analyzer
-
-`React.js` `Node.js` `Express.js` `MongoDB` `JWT` `DeepSeek API` `Multer` `pdf-parse` `Tailwind CSS`
-
-A MERN application for managing job applications and analysing resumes against job descriptions.
-
-**Highlights**
-
-* Built a secure dashboard for managing job applications, notes, and interview status.
-* Integrated **DeepSeek API** for resume and job-description analysis.
-* Generates **ATS scores, skill gaps, and improvement recommendations**.
-* Built a PDF processing pipeline using **Multer and pdf-parse**.
-* Added keyword-based fallback processing when the AI service is unavailable.
-* Tested authentication and resume-analysis APIs using **Postman**.
-
-<a href="https://github.com/Cveerababu15/AI-Job-Application-Tracker">Repository</a>  •  <a href="https://ai-job-application-tracker-ten.vercel.app/">Live Demo</a>
+<p>
+  <a href="https://github.com/Cveerababu15/AgroConnect">Repository</a> •
+  <a href="https://agro-connect-wgmn.vercel.app">Live Demo</a>
+</p>
 
 ---
 
-### NewsHub — MERN News Platform with AI
+### NewsHub — News Platform with AI Summaries
 
-`React.js` `Node.js` `MongoDB` `JWT` `Hugging Face API` `Cloudinary`
+**Tech Stack:** React.js · Node.js · Express.js · MongoDB · JWT · Hugging Face API · Cloudinary
 
-A MERN-based news platform with personalised content and AI-powered functionality.
+A news platform that supports article publishing, personalised feeds, and AI-generated summaries.
 
-**Highlights**
+**Key Features**
 
-* Built personalised news feeds using MongoDB queries.
-* Added a **trending-news fallback** for new users without established preferences.
-* Implemented JWT-protected APIs.
-* Added optimistic UI interactions, bookmarking, and nested comments.
-* Implemented image uploads using **Multer and Cloudinary**.
-* Tested authentication, publishing, and bookmarking workflows using **Postman**.
+- Implemented personalised news feeds using MongoDB queries.
+- Added trending-news recommendations for new users.
+- Built JWT-protected APIs for user interactions.
+- Implemented bookmarks and nested comments.
+- Integrated image uploads using Multer and Cloudinary.
+- Added AI-generated summaries using the Hugging Face Inference API.
 
-<a href="https://github.com/Cveerababu15/">Repository</a>  •  <a href="#">Live Demo</a>
-
----
-
-## What I Work With
-
-```text
-Frontend
-React.js · Next.js · TypeScript · JavaScript · Tailwind CSS · Redux Toolkit · Zustand
-
-Backend
-Node.js · Express.js · REST APIs · MVC Architecture
-
-Database
-MongoDB · Mongoose · SQL
-
-Authentication
-JWT · RBAC · API Validation
-
-AI Integration
-DeepSeek API · Hugging Face API · AI-powered Features
-
-Tools & DevOps
-Git · GitHub · Postman · Docker · Vercel · Render · Cloudinary · CI/CD
-```
+<p>
+  <a href="https://github.com/Cveerababu15">Explore my GitHub repositories</a>
+</p>
 
 ---
 
 ## GitHub & Coding
 
-* Built, tested, and deployed **6 full-stack MERN applications**.
-* Solved **100+ algorithmic problems on LeetCode**.
-* Practised problems involving arrays, strings, recursion, sorting, linked lists, and two-pointer patterns.
-* Actively contributing to real-world codebases through **GitHub Issues, Git commits, Pull Requests, and code reviews**.
-* Continuously improving backend architecture, API design, authentication, database design, and problem-solving skills.
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=Cveerababu15&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" height="165" alt="GitHub statistics" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Cveerababu15&layout=compact&theme=tokyonight&hide_border=true" height="165" alt="Most used languages" />
+</p>
 
-<a href="https://leetcode.com/u/vicky8337284/">View LeetCode Profile</a>
+<p align="center">
+  <img
+    src="https://github-readme-streak-stats-eight.vercel.app/?user=Cveerababu15&theme=tokyonight&hide_border=true"
+    alt="GitHub Contribution Streak"
+  />
+</p>
+
+- Solved **100+ algorithmic problems on LeetCode**.
+- Practised arrays, strings, recursion, sorting, linked lists, and two-pointer patterns.
+- Built and deployed full-stack MERN applications.
+- Contributed to professional codebases through GitHub issues and pull requests.
+
+<p align="center">
+  <a href="https://leetcode.com/u/vicky8337284/">
+    <img src="https://leetcard.jacoblin.cool/vicky8337284?theme=dark&font=Fira%20Code&ext=heatmap" alt="LeetCode profile" />
+  </a>
+</p>
 
 ---
 
 ## Currently Learning
 
-```text
-Next.js
-TypeScript
-Backend Architecture
-REST API Design
-MongoDB & Database Design
-Testing
-Docker
-CI/CD
-Cloud & Deployment
-System Design
-```
+<p>
+  <img src="https://img.shields.io/badge/Next.js-Learning-black?style=flat-square&logo=next.js" />
+  <img src="https://img.shields.io/badge/TypeScript-Practice-blue?style=flat-square&logo=typescript" />
+  <img src="https://img.shields.io/badge/Backend-Architecture-green?style=flat-square" />
+  <img src="https://img.shields.io/badge/Docker-Fundamentals-blue?style=flat-square&logo=docker" />
+  <img src="https://img.shields.io/badge/CI%2FCD-Fundamentals-orange?style=flat-square" />
+</p>
+
+- Backend architecture and scalable API design
+- TypeScript and Next.js
+- Testing and code quality
+- Docker and CI/CD
+- Cloud deployment
+- System design fundamentals
 
 ---
 
 ## Career Goal
 
-I am looking for an opportunity where I can work on **real-world software products**, contribute across the frontend and backend, and continue growing as a software engineer.
+I'm looking for an opportunity to work on **real-world software products**, contribute to frontend and backend development, and continue growing as a Software Developer.
 
-**Open to:**
+**Open to opportunities:**
 
-Full Stack Developer · MERN Stack Developer · Software Developer · Frontend Developer
+`Software Developer` · `MERN Stack Developer` · `Full Stack Developer` · `Frontend Developer`
 
 ---
 
 <p align="center">
-  <strong>Building. Learning. Improving.</strong>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=36BCF7&height=100&section=footer" alt="Animated profile footer" />
+</p>
+
+<p align="center">
+  <strong>Building • Learning • Improving</strong>
 </p>
