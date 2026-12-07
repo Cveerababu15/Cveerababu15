@@ -1,252 +1,367 @@
-<h1 align="center">Veerababu Chakali</h1>
+<!--
+  VEERABABU CHAKALI | GitHub Profile README
+  Repository: Cveerababu15
+-->
 
-<h3 align="center">Software Developer | MERN Stack | Full Stack Development</h3>
+<div align="center">
 
-<p align="center">
-  <a href="mailto:devveerababu@gmail.com">Email</a> •
-  <a href="https://www.linkedin.com/in/veerababu-developer/">LinkedIn</a> •
-  <a href="https://react-portfolia-kappa.vercel.app/">Portfolio</a> •
-  <a href="https://github.com/Cveerababu15">GitHub</a> •
-  <a href="https://leetcode.com/u/vicky8337284/">LeetCode</a>
-</p>
+<img src="https://capsule-render.vercel.app/api?type=venom&height=220&text=VEERABABU%20CHAKALI&fontSize=48&fontColor=36BCF7&stroke=36BCF7&strokeWidth=1&animation=fadeIn&fontAlignY=45&desc=FULL-STACK%20DEVELOPER%20%7C%20MERN%20STACK&descAlignY=65&descSize=17&color=0:0D1117,100:161B22" width="100%" />
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=650&lines=MERN+Stack+Developer;Building+Full+Stack+Applications;Developing+REST+APIs;Learning+and+Improving+Every+Day" alt="Typing animation" />
-</p>
+<br/>
+
+<a href="mailto:devveerababu@gmail.com">
+  <img src="https://img.shields.io/badge/EMAIL-Contact-0D1117?style=for-the-badge&logo=gmail&logoColor=EA4335" />
+</a>
+<a href="https://www.linkedin.com/in/veerababu-developer/">
+  <img src="https://img.shields.io/badge/LINKEDIN-Connect-0D1117?style=for-the-badge&logo=linkedin&logoColor=0A66C2" />
+</a>
+<a href="https://react-portfolia-kappa.vercel.app/">
+  <img src="https://img.shields.io/badge/PORTFOLIO-Explore-0D1117?style=for-the-badge&logo=vercel&logoColor=white" />
+</a>
+<a href="https://github.com/Cveerababu15">
+  <img src="https://img.shields.io/badge/GITHUB-Follow-0D1117?style=for-the-badge&logo=github&logoColor=white" />
+</a>
+<a href="https://leetcode.com/u/vicky8337284/">
+  <img src="https://img.shields.io/badge/LEETCODE-Profile-0D1117?style=for-the-badge&logo=leetcode&logoColor=FFA116" />
+</a>
+
+<br/><br/>
+
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=21&duration=2800&pause=900&color=36BCF7&center=true&vCenter=true&width=750&lines=Building+Full-Stack+Web+Applications;Developing+RESTful+Backend+Systems;React.js+%7C+Node.js+%7C+Express.js;MongoDB+%7C+TypeScript+%7C+JavaScript;Turning+Ideas+Into+Working+Software" />
+
+<br/><br/>
+
+<img src="https://komarev.com/ghpvc/?username=Cveerababu15&style=for-the-badge&color=0D1117&label=PROFILE+VIEWS" />
+<img src="https://img.shields.io/badge/STATUS-Open%20to%20Opportunities-0D1117?style=for-the-badge&logo=github&logoColor=36BCF7" />
+
+</div>
 
 ---
 
-## About Me
+## `01. // WHO AM I?`
 
-I'm a **Computer Science graduate (B.Tech, 2025)** with hands-on experience in full-stack web development and professional internships.
+```javascript
+const developer = {
+    name: "Veerababu Chakali",
+    location: "Bengaluru, India",
+    education: "B.Tech - Computer Science & Engineering",
+    graduation: 2025,
 
-My primary focus is building practical web applications using:
+    role: "Full-Stack Developer",
 
-- React.js, JavaScript, and TypeScript
-- Node.js and Express.js
-- MongoDB and Mongoose
-- REST API development
-- JWT Authentication and RBAC
-- Modular backend architecture
+    specialization: [
+        "React.js",
+        "Node.js",
+        "Express.js",
+        "MongoDB",
+        "REST API Development"
+    ],
 
-I have contributed to real-world codebases through GitHub issues, pull requests, API development, frontend improvements, and application security fixes.
+    currently: [
+        "Building backend systems",
+        "Contributing to real-world applications",
+        "Improving software engineering skills"
+    ],
 
-Currently, I'm working on backend development at an early-stage startup and contributing to a learning platform at UptoSkills.
+    interests: [
+        "Backend Architecture",
+        "Full-Stack Development",
+        "Problem Solving"
+    ],
 
-**Career Objective:** To contribute to real-world software products, strengthen my engineering skills, and grow as a Software Developer.
+    objective:
+        "Build practical software products and grow as a Software Developer."
+};
+```
+
+I'm a **Full-Stack Developer** working with the MERN stack, experienced in developing REST APIs, implementing JWT authentication and role-based access control, and building full-stack web applications.
+
+Through remote internships and personal projects, I've worked on real-world codebases, contributed merged pull requests, improved application security, and developed reusable frontend components.
+
+My focus is on writing maintainable code, understanding application architecture, and building software that solves practical problems.
 
 ---
 
-## Technical Skills
+## `02. // TECH STACK`
 
-### Programming Languages
+<div align="center">
 
-<p>
-  <img src="https://skillicons.dev/icons?i=javascript,typescript,python" alt="Programming languages" />
-</p>
+### Languages
+
+<img src="https://skillicons.dev/icons?i=javascript,typescript,python,mysql&theme=dark" />
 
 `JavaScript (ES6+)` · `TypeScript` · `SQL`
 
-### Frontend Development
+<br/>
 
-<p>
-  <img src="https://skillicons.dev/icons?i=react,nextjs,html,css,tailwind,redux" alt="Frontend technologies" />
-</p>
+### Frontend Engineering
+
+<img src="https://skillicons.dev/icons?i=react,nextjs,html,css,tailwind&theme=dark" />
 
 `React.js` · `Next.js` · `HTML5` · `CSS3` · `Tailwind CSS` · `Framer Motion`
 
-### Backend Development
+<br/>
 
-<p>
-  <img src="https://skillicons.dev/icons?i=nodejs,express" alt="Backend technologies" />
-</p>
+### Backend Engineering
 
-`Node.js` · `Express.js` · `REST APIs` · `MVC Architecture` · `Modular Backend Architecture`
+<img src="https://skillicons.dev/icons?i=nodejs,express&theme=dark" />
+
+`Node.js` · `Express.js` · `REST APIs` · `Middleware` · `MVC Architecture`
+
+<br/>
 
 ### Databases
 
-<p>
-  <img src="https://skillicons.dev/icons?i=mongodb,mysql" alt="Database technologies" />
-</p>
+<img src="https://skillicons.dev/icons?i=mongodb,mysql&theme=dark" />
 
 `MongoDB` · `Mongoose` · `MySQL`
 
-### Authentication & Security
+<br/>
 
-`JWT Authentication` · `Role-Based Access Control (RBAC)` · `API Validation`
+### Developer Tools & Platforms
 
-### Tools & Platforms
-
-<p>
-  <img src="https://skillicons.dev/icons?i=git,github,postman,docker,vscode,vercel" alt="Developer tools" />
-</p>
+<img src="https://skillicons.dev/icons?i=git,github,postman,vscode,vercel,cloudinary&theme=dark" />
 
 `Git` · `GitHub` · `Postman` · `VS Code` · `Vercel` · `Render` · `Cloudinary`
 
-### Familiar With
+<br/>
 
-`Redux Toolkit` · `Zustand` · `Docker`
+### Core Concepts
 
----
+`Data Structures & Algorithms` · `Object-Oriented Programming` · `Responsive Web Design`
 
-## Professional Experience
-
-### MERN Stack Intern — Arpzo Tech
-
-**Sep 2026 – Present | Remote**
-
-- Building the delivery-rider backend for a food ordering platform with restaurant POS features using Node.js and Express.js.
-- Developing Mongoose schemas, validation middleware, and centralised error handling.
-- Working with modular routes and controllers.
-- Contributing to admin and manager dashboards built with Next.js and TypeScript.
-
-### MERN Stack Intern — UptoSkills
-
-**Oct 2026 – Present | Remote**
-
-- Contributed **7+ merged pull requests** to AI Mentor, a learning platform built with React.js, Express.js, PostgreSQL, and FastAPI.
-- Built an admin endpoint for updating lesson videos with course-ownership validation.
-- Improved API security by sanitising error responses and adding a cooldown to forgot-password requests.
-- Implemented React Error and Suspense boundaries.
-- Added shared Zod password validation with a live checklist and keyboard-accessible navigation.
-
-### Web Development Intern — HashCode Technologies
-
-**Jan 2026 – Apr 2026 | Remote**
-
-- Built and maintained **10+ reusable React.js components** for client websites.
-- Implemented Framer Motion transitions to improve navigation and user interaction.
-- Refined navigation and footer components for consistent layouts.
-- Standardised typography, styling, and reusable Tailwind utility classes.
+</div>
 
 ---
 
-## Featured Projects
+## `03. // EXPERIENCE.log`
 
-### JobTracker AI — Job Application Tracker & Resume Analyser
+### `01` — MERN Stack Intern | UptoSkills
 
-**Tech Stack:** React.js · Node.js · Express.js · MongoDB · JWT · DeepSeek API
+**October 2026 – Present** · Remote
 
-A full-stack application for tracking job applications and analysing resumes against job descriptions.
+- Contributed **7+ merged pull requests** to AI Mentor.
+- Built a lesson-video update API with Sequelize course-to-lesson ownership validation and an admin analytics card showing live course enrollment shares.
+- Improved backend security by sanitising 500 error responses and adding a 60-second cooldown on forgot-password endpoints to block duplicate emails.
+- Scoped React Error and Suspense boundaries around dashboard routes to prevent full-page crashes.
+- Updated navigation links for accessibility.
+- Added unit tests using Vitest and node:test.
 
-**Key Features**
+### `02` — Web Development Intern | HashCode Technologies
 
-- Built a dashboard for managing job applications and interview schedules.
-- Implemented JWT-based user authentication.
-- Extracted resume text using Multer and pdf-parse.
-- Integrated DeepSeek API to compare resumes with job descriptions.
-- Generated resume match scores and analysis.
-- Implemented keyword-based fallback processing for API failures.
+**January 2026 – April 2026** · Remote
 
-<p>
-  <a href="https://github.com/Cveerababu15/AI-Job-Application-Tracker">Repository</a> •
-  <a href="https://ai-job-application-tracker-ten.vercel.app/">Live Demo</a>
-</p>
-
----
-
-### AgroConnect — Farm-to-Table Supply Platform
-
-**Tech Stack:** React.js · Node.js · Express.js · MongoDB · JWT · Tailwind CSS
-
-A multi-role platform connecting farmers, restaurants, and delivery drivers through role-specific dashboards.
-
-**Key Features**
-
-- Developed separate dashboards for farmers, restaurants, and drivers.
-- Implemented JWT authentication and RBAC middleware.
-- Built **15+ REST API endpoints** using the MVC architecture.
-- Developed product, order, and delivery workflows.
-- Tested authentication and role-based API workflows using Postman.
-
-<p>
-  <a href="https://github.com/Cveerababu15/AgroConnect">Repository</a> •
-  <a href="https://agro-connect-wgmn.vercel.app">Live Demo</a>
-</p>
+- Built and maintained **10+ reusable React.js components** for client websites using JavaScript and Tailwind CSS.
+- Added Framer Motion transitions.
+- Improved responsive navigation headers and footers for desktop and mobile screens.
 
 ---
 
-### NewsHub — News Platform with AI Summaries
+## `04. // PROJECTS.showcase`
 
-**Tech Stack:** React.js · Node.js · Express.js · MongoDB · JWT · Hugging Face API · Cloudinary
+<div align="center">
 
-A news platform that supports article publishing, personalised feeds, and AI-generated summaries.
+<img src="https://img.shields.io/badge/SELECTED_WORK-FULL--STACK_PROJECTS-0D1117?style=for-the-badge&logo=github&logoColor=36BCF7" />
 
-**Key Features**
+</div>
 
-- Implemented personalised news feeds using MongoDB queries.
-- Added trending-news recommendations for new users.
-- Built JWT-protected APIs for user interactions.
-- Implemented bookmarks and nested comments.
-- Integrated image uploads using Multer and Cloudinary.
-- Added AI-generated summaries using the Hugging Face Inference API.
+### `01` — JobTracker AI
 
-<p>
-  <a href="https://github.com/Cveerababu15">Explore my GitHub repositories</a>
-</p>
+**Job Application Tracker & Resume Analyser**
 
----
+<img src="https://img.shields.io/badge/REACT-20232A?style=flat-square&logo=react&logoColor=61DAFB" />
+<img src="https://img.shields.io/badge/NODE.JS-339933?style=flat-square&logo=nodedotjs&logoColor=white" />
+<img src="https://img.shields.io/badge/EXPRESS-000000?style=flat-square&logo=express&logoColor=white" />
+<img src="https://img.shields.io/badge/MONGODB-47A248?style=flat-square&logo=mongodb&logoColor=white" />
+<img src="https://img.shields.io/badge/JWT-000000?style=flat-square&logo=jsonwebtokens&logoColor=white" />
 
-## GitHub & Coding
+A full-stack job tracking platform with application management, resume evaluation, and an analytics dashboard.
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Cveerababu15&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" height="165" alt="GitHub statistics" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Cveerababu15&layout=compact&theme=tokyonight&hide_border=true" height="165" alt="Most used languages" />
-</p>
+**Key Engineering Work**
 
-<p align="center">
-  <img
-    src="https://github-readme-streak-stats-eight.vercel.app/?user=Cveerababu15&theme=tokyonight&hide_border=true"
-    alt="GitHub Contribution Streak"
-  />
-</p>
+- Developed JWT authentication and job application management.
+- Built an analytics dashboard for pipeline progress and match scores.
+- Extracted PDF resume text using Multer and pdf-parse.
+- Integrated an AI API to evaluate resumes against job descriptions.
+- Added keyword-based fallback processing for API failures.
 
-- Solved **100+ algorithmic problems on LeetCode**.
-- Practised arrays, strings, recursion, sorting, linked lists, and two-pointer patterns.
-- Built and deployed full-stack MERN applications.
-- Contributed to professional codebases through GitHub issues and pull requests.
+<div align="left">
 
-<p align="center">
-  <a href="https://leetcode.com/u/vicky8337284/">
-    <img src="https://leetcard.jacoblin.cool/vicky8337284?theme=dark&font=Fira%20Code&ext=heatmap" alt="LeetCode profile" />
-  </a>
-</p>
+<a href="https://github.com/Cveerababu15/AI-Job-Application-Tracker">
+  <img src="https://img.shields.io/badge/VIEW_SOURCE-181717?style=for-the-badge&logo=github&logoColor=white" />
+</a>
+<a href="https://ai-job-application-tracker-ten.vercel.app/">
+  <img src="https://img.shields.io/badge/LIVE_DEMO-000000?style=for-the-badge&logo=vercel&logoColor=white" />
+</a>
+
+</div>
 
 ---
 
-## Currently Learning
+### `02` — AgroConnect
 
-<p>
-  <img src="https://img.shields.io/badge/Next.js-Learning-black?style=flat-square&logo=next.js" />
-  <img src="https://img.shields.io/badge/TypeScript-Practice-blue?style=flat-square&logo=typescript" />
-  <img src="https://img.shields.io/badge/Backend-Architecture-green?style=flat-square" />
-  <img src="https://img.shields.io/badge/Docker-Fundamentals-blue?style=flat-square&logo=docker" />
-  <img src="https://img.shields.io/badge/CI%2FCD-Fundamentals-orange?style=flat-square" />
-</p>
+**Farm-to-Table Supply Platform**
 
-- Backend architecture and scalable API design
-- TypeScript and Next.js
-- Testing and code quality
-- Docker and CI/CD
-- Cloud deployment
-- System design fundamentals
+<img src="https://img.shields.io/badge/REACT-20232A?style=flat-square&logo=react&logoColor=61DAFB" />
+<img src="https://img.shields.io/badge/NODE.JS-339933?style=flat-square&logo=nodedotjs&logoColor=white" />
+<img src="https://img.shields.io/badge/EXPRESS-000000?style=flat-square&logo=express&logoColor=white" />
+<img src="https://img.shields.io/badge/MONGODB-47A248?style=flat-square&logo=mongodb&logoColor=white" />
+<img src="https://img.shields.io/badge/TAILWIND-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white" />
+
+A multi-role marketplace connecting farmers, restaurants, and delivery drivers through dedicated dashboards.
+
+**Key Engineering Work**
+
+- Developed dedicated dashboards for different user roles.
+- Implemented JWT authentication and Role-Based Access Control (RBAC).
+- Built **15+ MVC REST API endpoints**.
+- Developed product listing, order, and delivery workflows.
+
+<div align="left">
+
+<a href="https://github.com/Cveerababu15/AgroConnect">
+  <img src="https://img.shields.io/badge/VIEW_SOURCE-181717?style=for-the-badge&logo=github&logoColor=white" />
+</a>
+<a href="https://agro-connect-wgmn.vercel.app">
+  <img src="https://img.shields.io/badge/LIVE_DEMO-000000?style=for-the-badge&logo=vercel&logoColor=white" />
+</a>
+
+</div>
 
 ---
 
-## Career Goal
+### `03` — NewsHub
 
-I'm looking for an opportunity to work on **real-world software products**, contribute to frontend and backend development, and continue growing as a Software Developer.
+**News Publishing Platform with AI**
 
-**Open to opportunities:**
+<img src="https://img.shields.io/badge/REACT-20232A?style=flat-square&logo=react&logoColor=61DAFB" />
+<img src="https://img.shields.io/badge/NODE.JS-339933?style=flat-square&logo=nodedotjs&logoColor=white" />
+<img src="https://img.shields.io/badge/MONGODB-47A248?style=flat-square&logo=mongodb&logoColor=white" />
+<img src="https://img.shields.io/badge/HUGGING_FACE-FFD21E?style=flat-square&logo=huggingface&logoColor=black" />
+<img src="https://img.shields.io/badge/CLOUDINARY-3448C5?style=flat-square&logo=cloudinary&logoColor=white" />
 
-`Software Developer` · `MERN Stack Developer` · `Full Stack Developer` · `Frontend Developer`
+A news publishing platform with personalised feeds, user interactions, image uploads, and AI-powered article summaries.
+
+**Key Engineering Work**
+
+- Built personalised MongoDB feeds.
+- Developed JWT-protected APIs for bookmarks and nested comments.
+- Integrated Cloudinary image uploads.
+- Implemented article summarisation using the Hugging Face Inference API.
+
+<a href="https://github.com/Cveerababu15">
+  <img src="https://img.shields.io/badge/EXPLORE_GITHUB_REPOSITORIES-181717?style=for-the-badge&logo=github&logoColor=white" />
+</a>
 
 ---
 
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=36BCF7&height=100&section=footer" alt="Animated profile footer" />
-</p>
+### `04` — Backend System Architecture | Arpzo Tech
 
-<p align="center">
-  <strong>Building • Learning • Improving</strong>
-</p>
+**Early-Stage Startup · September 2026 – Present**
+
+<img src="https://img.shields.io/badge/NODE.JS-339933?style=flat-square&logo=nodedotjs&logoColor=white" />
+<img src="https://img.shields.io/badge/EXPRESS-000000?style=flat-square&logo=express&logoColor=white" />
+<img src="https://img.shields.io/badge/MONGODB-47A248?style=flat-square&logo=mongodb&logoColor=white" />
+
+- Building backend APIs, authentication flows, and database models from scratch for an early-stage startup product.
+- Designed Mongoose schemas, controllers, and request validation middleware.
+- Implemented centralised error handling to keep database writes clean and reliable.
+
+---
+
+## `05. // GITHUB_ANALYTICS`
+
+<div align="center">
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Cveerababu15&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github&include_all_commits=true" />
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Cveerababu15&layout=compact&theme=tokyonight&hide_border=true" />
+
+<br/><br/>
+
+<img width="70%" src="https://github-readme-streak-stats-eight.vercel.app/?user=Cveerababu15&theme=tokyonight&hide_border=true" />
+
+<br/><br/>
+
+<img src="https://github-profile-trophy.vercel.app/?username=Cveerababu15&theme=tokyonight&no-frame=true&no-bg=true&margin-w=8&row=1" />
+
+</div>
+
+---
+
+## `06. // PROBLEM_SOLVING`
+
+<div align="center">
+
+<a href="https://leetcode.com/u/vicky8337284/">
+  <img src="https://leetcard.jacoblin.cool/vicky8337284?theme=dark&font=JetBrains%20Mono&ext=heatmap" width="65%" alt="LeetCode profile and activity" />
+</a>
+
+</div>
+
+**Problem-Solving Highlights**
+
+- Solved **150+ problems on LeetCode**.
+- Practising Data Structures and Algorithms.
+- Focused on improving problem-solving and algorithmic thinking.
+
+---
+
+## `07. // CURRENTLY_BUILDING`
+
+<div align="center">
+
+<img src="https://img.shields.io/badge/FOCUS-Backend_Architecture-0D1117?style=for-the-badge&logo=serverfault&logoColor=36BCF7" />
+<img src="https://img.shields.io/badge/LEARNING-TypeScript-0D1117?style=for-the-badge&logo=typescript&logoColor=3178C6" />
+<img src="https://img.shields.io/badge/EXPLORING-Next.js-0D1117?style=for-the-badge&logo=nextdotjs&logoColor=white" />
+
+</div>
+
+```text
+CURRENT FOCUS
+│
+├── Backend Architecture
+├── Scalable REST API Design
+├── TypeScript
+├── Next.js
+├── Testing & Code Quality
+└── Software Engineering Fundamentals
+```
+
+---
+
+## `08. // EDUCATION & CERTIFICATIONS`
+
+**Bachelor of Technology — Computer Science and Engineering**
+
+Sri Venkatesa Perumal College of Engineering & Technology (SVPCET), Puttur
+
+`2021 – 2025` · `CGPA: 8.03/10`
+
+**Certifications**
+
+- Complete JavaScript with HTML5, CSS3 from Zero to Expert — Udemy
+- SQL Certification — Cognitive Class
+
+---
+
+## `09. // LET'S_CONNECT`
+
+I'm interested in opportunities where I can contribute to real-world software products, work with development teams, and continue growing as a Software Developer.
+
+**Open to roles:**
+
+`Software Developer` · `MERN Stack Developer` · `Full-Stack Developer` · `Frontend Developer`
+
+<div align="center">
+
+<a href="mailto:devveerababu@gmail.com">
+  <img src="https://img.shields.io/badge/LET'S_BUILD_SOMETHING-Contact_Me-0D1117?style=for-the-badge&logo=gmail&logoColor=EA4335" />
+</a>
+
+<br/><br/>
+
+**Building. Debugging. Learning. Improving.**
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,100:36BCF7&height=120&section=footer" width="100%" />
+
+</div>
