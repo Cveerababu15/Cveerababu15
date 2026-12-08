@@ -23,122 +23,130 @@
 
 ---
 
-## `01. // whoami`
+## `01. // WHO AM I?`
 
-```ts
-const developer: Developer = {
-  name: "Veerababu Chakali",
-  role: "Full-Stack Developer (MERN)",
-  location: "Bengaluru, India",
-  education: "B.Tech, Computer Science & Engineering (2025)",
+```javascript
+const developer = {
+    name: "Veerababu Chakali",
+    location: "Bengaluru, India",
+    education: "B.Tech - Computer Science & Engineering",
+    graduation: 2025,
 
-  stack: ["React.js", "Node.js", "Express.js", "MongoDB", "REST APIs"],
+    role: "Full-Stack Developer",
 
-  currently: {
-    arpzoTech: "Building the delivery-rider backend for a food-ordering platform",
-    uptoSkills: "Contributing merged pull requests to AI Mentor",
-    learning: ["Next.js", "TypeScript", "Testing"],
-  },
+    specialization: [
+        "React.js",
+        "Node.js",
+        "Express.js",
+        "MongoDB",
+        "REST API Development"
+    ],
 
-  openTo: ["Software Developer", "Full-Stack Developer", "MERN Stack Developer", "Frontend Developer"],
+    currently: [
+        "Building backend systems",
+        "Contributing to real-world applications",
+        "Improving software engineering skills"
+    ],
+
+    interests: [
+        "Backend Architecture",
+        "Full-Stack Development",
+        "Problem Solving"
+    ],
+
+    objective:
+        "Build practical software products and grow as a Software Developer."
 };
 ```
 
-I'm a Full-Stack Developer working with the MERN stack. I build REST APIs, JWT authentication with role-based access control, and React.js interfaces.
+I'm a **Full-Stack Developer** working with the MERN stack, experienced in developing REST APIs, implementing JWT authentication and role-based access control, and building full-stack web applications.
 
-Through remote internships and personal projects, I've worked in real codebases: merged pull requests, backend security fixes, reusable frontend components and unit tests.
+Through remote internships and personal projects, I've worked on real-world codebases, contributed merged pull requests, improved application security, and developed reusable frontend components.
+
+My focus is on writing maintainable code, understanding application architecture, and building software that solves practical problems.
 
 ---
 
-## `02. // tech_stack`
+## `02. // TECH STACK`
 
 <div align="center">
 
-**Languages**
+### Languages
 
-<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
-<img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
-<img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="SQL" />
+<img src="https://skillicons.dev/icons?i=javascript,typescript,mysql&theme=dark" alt="Languages" />
 
-**Frontend**
+`JavaScript (ES6+)` · `TypeScript` · `SQL`
 
-<img src="https://img.shields.io/badge/React.js-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React.js" />
-<img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" alt="Next.js" />
-<img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
-<img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" />
-<img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white" alt="Tailwind CSS" />
-<img src="https://img.shields.io/badge/Framer_Motion-0055FF?style=for-the-badge&logo=framer&logoColor=white" alt="Framer Motion" />
+<br/>
 
-**Backend**
+### Frontend Engineering
 
-<img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js" />
-<img src="https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white" alt="Express.js" />
-<img src="https://img.shields.io/badge/REST_APIs-FF6C37?style=for-the-badge&logo=postman&logoColor=white" alt="REST APIs" />
-<img src="https://img.shields.io/badge/JWT-000000?style=for-the-badge&logo=jsonwebtokens&logoColor=white" alt="JWT" />
-<img src="https://img.shields.io/badge/RBAC-0D1117?style=for-the-badge&logo=auth0&logoColor=white" alt="RBAC" />
+<img src="https://skillicons.dev/icons?i=react,nextjs,html,css,tailwind&theme=dark" alt="Frontend" />
 
-**Databases**
+`React.js` · `Next.js` · `HTML5` · `CSS3` · `Tailwind CSS` · `Framer Motion`
 
-<img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white" alt="MongoDB" />
-<img src="https://img.shields.io/badge/Mongoose-880000?style=for-the-badge&logo=mongoose&logoColor=white" alt="Mongoose" />
-<img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL" />
+<br/>
 
-**Tools & Platforms**
+### Backend Engineering
 
-<img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-<img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white" alt="Postman" />
-<img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white" alt="VS Code" />
-<img src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Vercel" />
-<img src="https://img.shields.io/badge/Render-46E3B7?style=for-the-badge&logo=render&logoColor=black" alt="Render" />
-<img src="https://img.shields.io/badge/Cloudinary-3448C5?style=for-the-badge&logo=cloudinary&logoColor=white" alt="Cloudinary" />
+<img src="https://skillicons.dev/icons?i=nodejs,express&theme=dark" alt="Backend" />
 
-**Core Concepts**
+`Node.js` · `Express.js` · `REST APIs` · `Middleware` · `MVC Architecture`
 
-`Data Structures & Algorithms` · `OOP` · `DBMS` · `MVC Architecture` · `Responsive Web Design`
+<br/>
+
+### Databases
+
+<img src="https://skillicons.dev/icons?i=mongodb,mysql&theme=dark" alt="Databases" />
+
+`MongoDB` · `Mongoose` · `MySQL`
+
+<br/>
+
+### Developer Tools & Platforms
+
+<img src="https://skillicons.dev/icons?i=git,github,postman,vscode,vercel&theme=dark" alt="Tools" />
+
+`Git` · `GitHub` · `Postman` · `VS Code` · `Vercel` · `Render` · `Cloudinary`
+
+<br/>
+
+### Core Concepts
+
+`Data Structures & Algorithms` · `Object-Oriented Programming` · `Responsive Web Design`
 
 </div>
 
 ---
 
-## `03. // experience.log`
+## `03. // EXPERIENCE.log`
 
-```diff
-+ MERN Stack Intern        @ UptoSkills                  Oct 2026 – Present   Remote
-+ MERN Stack Intern        @ Arpzo Tech (Startup)        Sep 2026 – Present   Remote
-+ Web Development Intern   @ HashCode Technologies       Jan 2026 – Apr 2026  Remote
-```
+### `01` — MERN Stack Intern | UptoSkills
 
-<details open>
-<summary><b>MERN Stack Intern · UptoSkills</b> · Oct 2026 – Present · Remote</summary>
-<br/>
+**October 2026 – Present** · Remote
 
 - Contributed **7+ merged pull requests** to AI Mentor.
-- Built a lesson-video update API with Sequelize course-to-lesson ownership validation, and an admin analytics card showing live course enrolment shares.
-- Improved backend security by sanitising 500 error responses and adding a 60-second cooldown on forgot-password requests to block duplicate emails.
+- Built a lesson-video update API with Sequelize course-to-lesson ownership validation and an admin analytics card showing live course enrolment shares.
+- Improved backend security by sanitising 500 error responses and adding a 60-second cooldown on forgot-password endpoints to block duplicate emails.
 - Scoped React Error and Suspense boundaries around dashboard routes to prevent full-page crashes.
-- Updated navigation links for accessibility and added unit tests using Vitest and `node:test`.
+- Updated navigation links for accessibility.
+- Added unit tests using Vitest and `node:test`.
 
-</details>
+### `02` — MERN Stack Intern | Arpzo Tech
 
-<details open>
-<summary><b>MERN Stack Intern · Arpzo Tech (Early-Stage Startup)</b> · Sep 2026 – Present · Remote</summary>
-<br/>
+**September 2026 – Present** · Remote · Early-Stage Startup
 
-- Building the delivery-rider backend for a food-ordering platform with POS features, using Node.js and Express.js.
+- Building backend APIs and database models for the company's product using Node.js, Express.js and MongoDB.
 - Writing Mongoose schemas, controllers, request validation middleware and centralised error handling.
 - Contributing to admin and manager dashboards built with Next.js and TypeScript.
 
-</details>
+### `03` — Web Development Intern | HashCode Technologies
 
-<details open>
-<summary><b>Web Development Intern · HashCode Technologies</b> · Jan 2026 – Apr 2026 · Remote</summary>
-<br/>
+**January 2026 – April 2026** · Remote
 
 - Built and maintained **10+ reusable React.js components** for client websites using JavaScript and Tailwind CSS.
-- Added Framer Motion transitions and improved responsive navigation headers and footers for desktop and mobile.
-
-</details>
+- Added Framer Motion transitions.
+- Improved responsive navigation headers and footers for desktop and mobile screens.
 
 ---
 
@@ -211,12 +219,12 @@ A news platform where registered users publish articles, with personalised feeds
 
 <div align="center">
 
-<img src="./profile-summary-card-output/tokyonight/0-profile-details.svg" width="100%" alt="GitHub profile details" />
+<img src="./profile-summary-card-output/react/0-profile-details.svg" width="100%" alt="GitHub profile details" />
 
-<img src="./profile-summary-card-output/tokyonight/3-stats.svg" width="49%" alt="GitHub stats" />
-<img src="./profile-summary-card-output/tokyonight/2-most-commit-language.svg" width="49%" alt="Most commit language" />
+<img src="./profile-summary-card-output/react/3-stats.svg" width="49%" alt="GitHub stats" />
+<img src="./profile-summary-card-output/react/2-most-commit-language.svg" width="49%" alt="Most commit language" />
 
-<img src="https://streak-stats.demolab.com?user=Cveerababu15&theme=tokyonight&hide_border=true" width="70%" alt="GitHub streak" />
+<img src="https://streak-stats.demolab.com?user=Cveerababu15&hide_border=true&background=0D1117&ring=36BCF7&fire=36BCF7&currStreakLabel=36BCF7&sideLabels=36BCF7&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=8B949E" width="70%" alt="GitHub streak" />
 
 
 </div>
