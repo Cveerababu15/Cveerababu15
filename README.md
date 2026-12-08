@@ -54,19 +54,50 @@ Through remote internships and personal projects, I've worked in real codebases:
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=js,ts,react,nextjs,html,css,tailwind,nodejs,express,mongodb,mysql,git,github,postman,vscode,vercel&theme=dark&perline=8" alt="Tech stack icons" />
+**Languages**
+
+<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
+<img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
+<img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="SQL" />
+
+**Frontend**
+
+<img src="https://img.shields.io/badge/React.js-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React.js" />
+<img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" alt="Next.js" />
+<img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
+<img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" />
+<img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white" alt="Tailwind CSS" />
+<img src="https://img.shields.io/badge/Framer_Motion-0055FF?style=for-the-badge&logo=framer&logoColor=white" alt="Framer Motion" />
+
+**Backend**
+
+<img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js" />
+<img src="https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white" alt="Express.js" />
+<img src="https://img.shields.io/badge/REST_APIs-FF6C37?style=for-the-badge&logo=postman&logoColor=white" alt="REST APIs" />
+<img src="https://img.shields.io/badge/JWT-000000?style=for-the-badge&logo=jsonwebtokens&logoColor=white" alt="JWT" />
+<img src="https://img.shields.io/badge/RBAC-0D1117?style=for-the-badge&logo=auth0&logoColor=white" alt="RBAC" />
+
+**Databases**
+
+<img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white" alt="MongoDB" />
+<img src="https://img.shields.io/badge/Mongoose-880000?style=for-the-badge&logo=mongoose&logoColor=white" alt="Mongoose" />
+<img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL" />
+
+**Tools & Platforms**
+
+<img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+<img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white" alt="Postman" />
+<img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white" alt="VS Code" />
+<img src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Vercel" />
+<img src="https://img.shields.io/badge/Render-46E3B7?style=for-the-badge&logo=render&logoColor=black" alt="Render" />
+<img src="https://img.shields.io/badge/Cloudinary-3448C5?style=for-the-badge&logo=cloudinary&logoColor=white" alt="Cloudinary" />
+
+**Core Concepts**
+
+`Data Structures & Algorithms` · `OOP` · `DBMS` · `MVC Architecture` · `Responsive Web Design`
 
 </div>
-
-| Area | Technologies |
-|---|---|
-| **Languages** | JavaScript (ES6+), TypeScript, SQL |
-| **Frontend** | React.js, Next.js, HTML5, CSS3, Tailwind CSS, Framer Motion |
-| **Backend** | Node.js, Express.js, REST APIs, Middleware, MVC Architecture |
-| **Databases** | MongoDB, Mongoose, MySQL |
-| **Auth & Security** | JWT Authentication, Role-Based Access Control (RBAC) |
-| **Tools & Platforms** | Git, GitHub, Postman, VS Code, Vercel, Render, Cloudinary |
-| **Core Concepts** | Data Structures & Algorithms, OOP, DBMS, Responsive Web Design |
 
 ---
 
@@ -113,70 +144,66 @@ Through remote internships and personal projects, I've worked in real codebases:
 
 ## `04. // projects`
 
-<table>
-<tr>
-<td width="33%" valign="top">
-
-### JobTracker AI
+### `01` — JobTracker AI
 **Job Application Tracker & Resume Analyser**
 
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
-![Express](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
-![JWT](https://img.shields.io/badge/JWT-000000?style=flat-square&logo=jsonwebtokens&logoColor=white)
+<img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
+<img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js" />
+<img src="https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white" alt="Express" />
+<img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white" alt="MongoDB" />
+<img src="https://img.shields.io/badge/JWT-000000?style=for-the-badge&logo=jsonwebtokens&logoColor=white" alt="JWT" />
+
+A full-stack platform for tracking job applications and checking resumes against job descriptions.
 
 - JWT authentication and job application management
 - PDF resume text extraction with Multer and pdf-parse
-- AI API evaluates resumes against job descriptions
-- Keyword-based fallback when the API fails
-- Analytics dashboard for progress and match scores
+- AI API evaluates resumes against job descriptions, with a keyword-based fallback when the API fails
+- Analytics dashboard for application progress and match scores
 
-[**Source**](https://github.com/Cveerababu15/AI-Job-Application-Tracker) · [**Live Demo**](https://ai-job-application-tracker-ten.vercel.app/)
+<a href="https://github.com/Cveerababu15/AI-Job-Application-Tracker"><img src="https://img.shields.io/badge/VIEW_SOURCE-181717?style=for-the-badge&logo=github&logoColor=white" alt="Source" /></a>
+<a href="https://ai-job-application-tracker-ten.vercel.app/"><img src="https://img.shields.io/badge/LIVE_DEMO-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Live demo" /></a>
 
-</td>
-<td width="33%" valign="top">
+---
 
-### AgroConnect
+### `02` — AgroConnect
 **Farm-to-Table Supply Platform**
 
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
-![Express](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
-![Tailwind](https://img.shields.io/badge/Tailwind-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
+<img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
+<img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js" />
+<img src="https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white" alt="Express" />
+<img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white" alt="MongoDB" />
+<img src="https://img.shields.io/badge/Tailwind-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white" alt="Tailwind" />
 
-- Multi-role marketplace for farmers, restaurants and delivery drivers
-- Dedicated dashboard for each role
-- JWT authentication and RBAC
-- 15+ REST API endpoints following MVC
+A multi-role marketplace connecting farmers, restaurants and delivery drivers through dedicated dashboards.
+
+- JWT authentication and Role-Based Access Control (RBAC) across user roles
+- 15+ REST API endpoints following the MVC pattern
 - Product listing, order and delivery workflows
 
-[**Source**](https://github.com/Cveerababu15/AgroConnect) · [**Live Demo**](https://agro-connect-wgmn.vercel.app)
+<a href="https://github.com/Cveerababu15/AgroConnect"><img src="https://img.shields.io/badge/VIEW_SOURCE-181717?style=for-the-badge&logo=github&logoColor=white" alt="Source" /></a>
+<a href="https://agro-connect-wgmn.vercel.app"><img src="https://img.shields.io/badge/LIVE_DEMO-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Live demo" /></a>
 
-</td>
-<td width="33%" valign="top">
+---
 
-### NewsHub
+### `03` — NewsHub
 **News Publishing Platform with AI**
 
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
-![Express](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
-![Cloudinary](https://img.shields.io/badge/Cloudinary-3448C5?style=flat-square&logo=cloudinary&logoColor=white)
+<img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
+<img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js" />
+<img src="https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white" alt="Express" />
+<img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white" alt="MongoDB" />
+<img src="https://img.shields.io/badge/Hugging_Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" alt="Hugging Face" />
+<img src="https://img.shields.io/badge/Cloudinary-3448C5?style=for-the-badge&logo=cloudinary&logoColor=white" alt="Cloudinary" />
 
-- Users publish articles after signing up
-- Article summaries via Hugging Face Inference API
-- Personalised feeds with MongoDB queries
-- JWT-protected bookmarks and nested comments
+A news platform where registered users publish articles, with personalised feeds and AI-generated summaries.
+
+- Article summaries via the Hugging Face Inference API
+- Personalised feeds built with MongoDB queries
+- JWT-protected APIs for bookmarks and nested comments
 - Image uploads with Cloudinary
 
-[**Source**](https://github.com/Cveerababu15/NEWS-HUB) · [**Live Demo**](https://news-hub-weld.vercel.app)
-
-</td>
-</tr>
-</table>
+<a href="https://github.com/Cveerababu15/NEWS-HUB"><img src="https://img.shields.io/badge/VIEW_SOURCE-181717?style=for-the-badge&logo=github&logoColor=white" alt="Source" /></a>
+<a href="https://news-hub-weld.vercel.app"><img src="https://img.shields.io/badge/LIVE_DEMO-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Live demo" /></a>
 
 ---
 
@@ -191,13 +218,6 @@ Through remote internships and personal projects, I've worked in real codebases:
 
 <img src="https://streak-stats.demolab.com?user=Cveerababu15&theme=tokyonight&hide_border=true" width="70%" alt="GitHub streak" />
 
-<br/><br/>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Cveerababu15/Cveerababu15/output/github-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Cveerababu15/Cveerababu15/output/github-snake.svg" />
-  <img src="https://raw.githubusercontent.com/Cveerababu15/Cveerababu15/output/github-snake-dark.svg" alt="Contribution snake animation" />
-</picture>
 
 </div>
 
