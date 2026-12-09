@@ -40,6 +40,8 @@ const developer = {
         "Express.js",
         "MongoDB",
         "REST API Development"
+        "HTMl",
+         "CSS"
     ],
 
     currently: [
