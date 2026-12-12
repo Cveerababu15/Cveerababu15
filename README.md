@@ -41,7 +41,9 @@ const developer = {
         "MongoDB",
         "REST API Development"
         "HTMl",
-         "CSS"
+        "CSS",
+        "Tailwind CSS",
+        "React-Router"
     ],
 
     currently: [
