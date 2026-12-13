@@ -40,10 +40,6 @@ const developer = {
         "Express.js",
         "MongoDB",
         "REST API Development"
-        "HTMl",
-        "CSS",
-        "Tailwind CSS",
-        "React-Router"
     ],
 
     currently: [
