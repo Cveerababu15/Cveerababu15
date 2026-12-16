@@ -39,7 +39,10 @@ const developer = {
         "Node.js",
         "Express.js",
         "MongoDB",
-        "REST API Development"
+        "REST API Development",
+        "HTML",
+        "CSS",
+        "Tailwind CSS"
     ],
 
     currently: [
