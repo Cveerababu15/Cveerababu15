@@ -40,6 +40,9 @@ const developer = {
         "Express.js",
         "MongoDB",
         "REST API Development",
+        "HTML",
+        "CSS",
+        "Tailwind CSS"
         
     ],
 
